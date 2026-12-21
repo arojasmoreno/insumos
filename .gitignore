@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+data
+*.log
+.env*.local
+next-env.d.ts
+data/cloud-uploads.json
+data/app.db.restore*
+/freebuff-sites-build/
+/.open-next/
+/.wrangler/
+
+/tsconfig.tsbuildinfo
+/tmp/
